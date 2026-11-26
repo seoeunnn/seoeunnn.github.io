@@ -38,8 +38,7 @@ h1, h2, h3, h4, h5, h6, .page__title, .archive__item-title,
 .sidebar h2, .sidebar h3, .sidebar h4, .sidebar h5, .sidebar h6,
 .sidebar .author__name, .greedy-nav .site-title { font-family: var(--archive-heading-font); }
 .page__content, .archive__item-excerpt, .archive__categories, .page__meta { font-family: var(--archive-font); }
-/* Keep the existing root sizes, sidebar dimensions, and bio font metrics.
-   In particular, do not change .author__bio or its paragraph's width/spacing. */
+/* Keep the existing root sizes and bio font metrics. */
 a, a:visited { color: var(--archive-accent); }
 h1, h2, h3, h4, h5, h6 { color: var(--archive-heading); }
 .sidebar .author__name, .sidebar .author__name a,
@@ -98,6 +97,22 @@ a:focus-visible, button:focus-visible, input:focus-visible, label:focus-visible 
 .page__title { font-weight: 700; letter-spacing: -.035em; line-height: 1.4; overflow-wrap: anywhere; }
 .page__content { line-height: 1.85; overflow-wrap: anywhere; }
 .page__content h2, .page__content h3 { letter-spacing: -.025em; border-color: var(--archive-border); }
+.sidebar__right .toc {
+  font-family: var(--archive-font); background: var(--archive-bg);
+  border-color: var(--archive-border); box-shadow: none;
+}
+.sidebar__right .toc .nav__title {
+  margin: 0; padding: .45rem .6rem; font-size: .65rem; line-height: 1.4;
+  background: var(--archive-bg); color: var(--archive-heading);
+}
+.sidebar__right .toc__menu { font-size: .6rem; }
+.sidebar__right .toc__menu a { padding: .2rem .6rem; line-height: 1.4; }
+@media (min-width: 80em) {
+  .layout--single .sidebar { width: calc(220px - 1em); }
+  .layout--single .page { width: calc(100% - 220px); }
+  .layout--single .author__avatar img { max-width: 90px; }
+  .sidebar__right { width: 240px; margin-inline-end: -340px; }
+}
 .page__meta, .page__date, .page__footer, .taxonomy__count { color: var(--archive-muted); }
 .taxonomy__section { scroll-margin-top: 1rem; }
 .taxonomy__index a { border-color: var(--archive-border); }
