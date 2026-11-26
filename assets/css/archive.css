@@ -107,7 +107,33 @@ a:focus-visible, button:focus-visible, input:focus-visible, label:focus-visible 
 }
 .sidebar__right .toc__menu { font-size: .6rem; }
 .sidebar__right .toc__menu a { padding: .2rem .6rem; line-height: 1.4; }
+@media (min-width: 64em) {
+  .layout--single #main:has(.page):not(:has(.sidebar__right)) {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    column-gap: 40px;
+  }
+  .layout--single #main:has(.page):not(:has(.sidebar__right))::before,
+  .layout--single #main:has(.page):not(:has(.sidebar__right))::after { display: none; }
+  .layout--single #main:not(:has(.sidebar__right)) > .sidebar {
+    grid-column: 1; grid-row: 1; width: auto; min-width: 0;
+    margin-inline-end: 0;
+  }
+  .layout--single #main .page:not(:has(.sidebar__right)) {
+    grid-column: 2; grid-row: 1; width: 100%; min-width: 0; padding-inline-end: 0;
+  }
+  .layout--single .page:not(:has(.sidebar__right)) .page__inner-wrap {
+    float: none; max-width: 800px; margin-inline: auto;
+  }
+  .layout--single #main:not(:has(.sidebar__right)) > .page__related {
+    grid-column: 2; min-width: 0;
+  }
+}
 @media (min-width: 80em) {
+  .layout--single #main:has(.page):not(:has(.sidebar__right)) {
+    grid-template-columns: 220px minmax(0, 800px) minmax(0, 1fr);
+    column-gap: 48px;
+  }
   .layout--single .sidebar { width: calc(220px - 1em); }
   .layout--single .page { width: calc(100% - 220px); }
   .layout--single .author__avatar img { max-width: 90px; }
