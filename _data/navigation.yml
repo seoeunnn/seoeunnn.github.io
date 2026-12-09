@@ -11,19 +11,19 @@ sidebar-category:
     url: /categories/
     children:
       - title: "개발"
-        url: /category/development/
+        url: /categories/development/
 
       - title: "CTF/Wargame"
-        url: /category/ctf-wargame/
+        url: /categories/ctf/
 
       - title: "Bug Bounty"
-        url: /category/bug-bounty/
+        url: /categories/bug-bounty/
 
       - title: "블로그/기술문서"
-        url: /category/tech-docs/
+        url: /categories/technical-notes/
 
       - title: "논문/컨퍼런스"
-        url: /category/papers-conferences/
+        url: /categories/papers/
 
       - title: "공모전/자격증"
-        url: /category/competitions-certifications/
+        url: /categories/achievements/

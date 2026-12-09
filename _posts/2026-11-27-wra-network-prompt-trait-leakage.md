@@ -1,6 +1,11 @@
 ---
 title: "[논문 리뷰] WRA의 네트워크 메타데이터를 통한 프롬프트 및 사용자 특성 추론"
 date: 2026-11-27
+slug: wra-network-leakage
+permalink: /categories/papers/posts/1/
+redirect_from:
+  - /posts/wra-network-leakage/
+  - /논문/컨퍼런스/wra-network-prompt-trait-leakage/
 categories:
   - "논문/컨퍼런스"
 toc: false

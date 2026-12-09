@@ -1,6 +1,8 @@
 ---
 title: "Bug Bounty"
 layout: category
-permalink: /category/bug-bounty/
+permalink: /categories/bug-bounty/
+redirect_from:
+  - /category/bug-bounty/
 category: "Bug Bounty"
 ---
